@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: 1;
+    font-family: "Roboto", sans-serif;
+}
+
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(./assets/microfoneWeb.png);
+    background-size: cover;
+    background-position: center;
+
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-right: 20%;
+
+    h1 {
+        color: #fff;
+        margin-bottom: 20px;
+        font-size: 50px;
+    }
+
+    span {
+        color: #a972ff
+    }
+
+    p {
+        color: #a972ff;
+        font-size: 28px
+    }
+}
+
+main:before {
+    content: "";
+    top: 0;
+    left: 0;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#content {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 80%;
+
+    textarea {
+        width: 60%;
+        height: 150px;
+        padding: 10px;
+        font-size: 19px;
+        border-radius: 10px;
+        border: none;
+        outline: none;
+        background-color: #a872ff3e;
+        padding: 10px 0 0 10px;
+        margin-bottom: 15px;
+        color: #fff;
+    }
+
+    input[type="file"] {
+        display: none;
+    }
+
+    .actions {
+        margin-top: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        width: 70%;
+
+        .action-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            min-width: 180px;
+
+        }
+
+
+
+    }
+
+    #label-file,
+    #voice,
+    #listen-btn,
+    #save-btn {
+        padding: 10px 20px;
+        background-color: transparent;
+        color: #fff;
+        border-radius: 10px;
+        border: 1px solid #8b56c2;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        width: 100%;
+        font-size: 24px;
+
+        &:hover {
+            background-color: #a872ff3e;
+        }
+    }
+
+
+    #voice {
+        width: 100%;
+    }
+
+    #voice:hover {
+        color: black;
+    }
+}
+
+@media screen and (max-width: 1500px) {
+    main {
+        background-size: cover;
+        background-position: center;
+        background-image: url(./assets/microfoneMobile.png);
+        padding-right: 0%;
+    }
+
+    #content {
+        width: 100%;
+        gap: 35px;
+
+        textarea {
+            margin-top: 40px;
+        }
+    }
+
+    .actions {
+        justify-content: space-between;
+        width: 100%;
+        gap: 20px;
+    }
+
+    #label-file,
+    #voice,
+    #listen-btn,
+    #save-btn {
+
+        font-size: 20px;
+
+    }
+
+}
+
+@media screen and (max-width: 1260px) {
+
+    .actions {
+        flex-direction: column;
+        gap: 20px;
+
+    }
+
+}
+
+@media screen and (max-width: 700px) {
+    #content {
+
+        .actions {
+            .box1 {
+                width: 120%;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    main {
+        background-position: right;
+
+        h1 {
+            font-size: 30px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+    }
+
+    #content {
+
+        textarea {
+            width: 90%;
+        }
+
+    }
+
+}

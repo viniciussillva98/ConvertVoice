@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Text</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <h1>Conversor de <span>texto</span> para <span>voz</span></h1>
+        <p>Digíte um texto ou envie um arquivo</p>
+
+        <div id="content">
+            <textarea placeholder="Digite aqui..." id="text"></textarea>
+
+            <div>
+                <label for="upload" id="label-file">Importar arquivo</label>
+                <input type="file" id="upload" accept=".txt">
+            </div>
+
+            <div class="actions">
+                <div class="action-box box1">
+                    <p>Selecionar voz</p>
+                    <select id="voice"></select>
+                </div>
+                <div class="action-box box2">
+                    <p>Reproduzir</p>
+                    <button id="listen-btn">Play</button>
+                </div>
+                <div class="action-box box3">
+                    <p>Salvar</p>
+                    <button id="save-btn">Download</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
